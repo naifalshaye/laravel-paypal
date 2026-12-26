@@ -1,4 +1,8 @@
 # Laravel PayPal Package
+
+> **Not supported anymore.** This package is no longer maintained and will not receive updates.
+> PayPal has deprecated the classic API it uses, and it had only 11 installs in the past year, so it is no longer worth maintaining.
+
 To communicate with PayPal API to get current balance and transactions.
 
 ## Installation
